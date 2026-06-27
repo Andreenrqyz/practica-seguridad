@@ -1,0 +1,2 @@
+El puerto SSH (22) es uno de los más seguros del mundo.
+
